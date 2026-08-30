@@ -52,6 +52,11 @@
 *.tar
 *.gz
 
+# Explicitly approved, metadata-sanitized public examples
+!examples/
+!examples/public/
+!examples/public/*.png
+
 # Local photo workflows
 assets/
 originals/

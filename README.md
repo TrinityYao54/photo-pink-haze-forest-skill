@@ -1,16 +1,81 @@
-# photo-pink-haze-forest
+# 日系旅行与粉雾森系摄影后期 Skill
 
-一个面向 Codex 的摄影后期 Skill，用于把已授权的森林人像统一成“粉雾逆光森系”：粉象牙肤色、克制森绿、珍珠薄纱、柔和侧逆光与真实朦胧感。
+[English](README_EN.md) · 简体中文
 
-This is a privacy-safe public Codex skill for a restrained pink-haze, backlit forest portrait grade. The public package intentionally contains no photos or personal style-reference assets.
+一个面向 Codex 的摄影后期 Skill。它会先理解原图，再从多种日系方向中选择合适的调色方法：普通旅行照、柔粉旅行、日系昭和、昭和复古胶片、绿色森系或粉雾逆光森系。
 
-## 特点
+它专注于色彩、曝光、对比度和光影氛围，不主动改变人物、建筑、构图和画面内容。
 
-- 只调整色彩、曝光与光影氛围，不主动改变人物或画面内容。
-- 区分“局部粉润生气”和“全图粉色罩染”。
-- 支持亮薄纱、暗林气泡、暗林薄纱与日系昭和低粉方向。
-- 批量照片从各自原图开始，并按人物亮度、肤色、森绿与雾感统一。
-- 内置隐私边界：不把用户照片、EXIF 或私人路径放入 Skill 或公开仓库。
+## 你可以把照片调成什么感觉？
+
+| 风格 | 普通人的直观理解 | 最适合的照片 |
+| --- | --- | --- |
+| 日系清透旅行 | 像天气很好时拍出的干净旅行相册，亮但不过曝，颜色自然 | 建筑、街景、海边、咖啡店、白天合影 |
+| 日系柔粉旅行 | 在真实旅行照上增加一点淡粉晨光和浪漫感 | 欧洲建筑、石材、红砖、日落、浅色天空 |
+| 日系昭和清新 | 像旧杂志或家庭相册，怀旧但依然明快 | 校园、公园、海边、复古穿搭、阳光街道 |
+| 日系昭和复古胶片 | 像保存多年的彩色负片，褪色、颗粒和年代感更明显 | 车站、旧街区、夜晚招牌、室内暖灯 |
+| 克制绿色森系 | 绿色是主角，但人物肤色干净，不会被绿光吞没 | 森林、公园、蕨类、暗背景人像 |
+| 粉雾逆光森系 | 粉润肤色、深森绿、薄纱和侧逆光，柔软梦感但仍真实 | 森林人像、花裙、薄纱、发丝逆光 |
+
+每种风格的颜色关系、适用场景、常见错误和完整提示词都在 [风格配方](references/style-recipes.md) 中。
+
+## 公开示例
+
+所有图片均经过重新编码，不包含 EXIF、GPS、设备、拍摄时间、XMP 或生成服务元数据。
+
+### 普通旅行照：日系柔粉旅行
+
+上半部分或左侧为原图，下半部分或右侧为调色结果。
+
+![日系柔粉旅行示例一](examples/public/travel-soft-pink-before-after-01.png)
+
+![日系柔粉旅行示例二](examples/public/travel-soft-pink-before-after-02.png)
+
+### 森系人像：绿色为主色
+
+森林示例中的人物身份为保护隐私而经过 AI 替换。图片只用于展示绿色、肤色、明暗和雾感关系，不作为真实人物样貌参考。
+
+![克制绿色森系示例一](examples/public/forest-green-before-after-01.png)
+
+![克制绿色森系示例二](examples/public/forest-green-before-after-02.png)
+
+## 怎么使用
+
+安装后附上你有权编辑的照片，并直接说出想要的风格：
+
+```text
+$photo-pink-haze-forest 把这张建筑旅行照调成日系柔粉旅行风，中等强度，保持天空和建筑细节。
+```
+
+```text
+$photo-pink-haze-forest 把这组森林人像统一成克制绿色森系，让绿色成为主色，但肤色不要发青。
+```
+
+```text
+$photo-pink-haze-forest 尝试日系昭和复古胶片，轻微颗粒，不要假漏光，也不要改变画面内容。
+```
+
+你也可以不指定风格，让 Skill 根据照片推荐：
+
+```text
+$photo-pink-haze-forest 看看这张照片更适合日系清透、昭和清新还是柔粉旅行，并先说明差别。
+```
+
+建议同时告诉它：
+
+- 想要的风格名称。
+- 强度是轻度、中度还是明显。
+- 哪些内容必须保持不变。
+- 最在意的地方，例如肤色、天空、绿色、逆光或颗粒。
+- 是单张试修，还是需要统一一整组照片。
+
+## Skill 的工作原则
+
+- 每张都从原图开始，返修不会在旧成片上反复叠加。
+- 调色不是重绘：不换脸、不改五官、不改建筑、不新增太阳和光斑。
+- 批量照片按视觉结果统一，不机械复制同一套滑块数值。
+- 默认保留真实摄影感，避免全图粉色、荧光绿、奶油黄和过度雾化。
+- 原图不会被覆盖；公开样例必须得到授权并通过隐私检查。
 
 ## 安装
 
@@ -18,30 +83,30 @@ This is a privacy-safe public Codex skill for a restrained pink-haze, backlit fo
 git clone https://github.com/TrinityYao54/photo-pink-haze-forest-skill.git ~/.codex/skills/photo-pink-haze-forest
 ```
 
-随后可以直接调用：
-
-```text
-$photo-pink-haze-forest 把这组已授权的人像统一调成粉雾逆光森系。
-```
-
-也可以把仓库目录打包为 ZIP；OpenAI Skills 接口支持上传 Skill 目录或单个 ZIP 包。
-
-## 仓库内容
+仓库主要内容：
 
 ```text
 photo-pink-haze-forest-skill/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
+├── references/
+│   ├── style-recipes.md
+│   └── style-recipes-en.md
+├── examples/
+│   └── public/
 ├── README.md
+├── README_EN.md
 ├── SECURITY.md
 └── .gitignore
 ```
 
 ## 隐私说明
 
-本仓库不包含原图、成片、真人风格锚点、EXIF、工作副本或本地绝对路径。`.gitignore` 默认拦截常见照片、RAW、视频、音频、压缩包、输出目录和凭据文件。
+仓库只接收经过明确授权和元数据净化的公开示例。原图、私人风格参考、HEIC/RAW、工作副本、本地路径和未授权真人照片不得提交。
+
+公开森林示例使用 AI 替换人物身份；这不代表 Skill 会替换用户照片中的人物。实际调色任务仍锁定原始人物身份与画面内容。
 
 ## License
 
-No license file is included. All rights are reserved unless the repository owner adds a license later.
+当前未提供开源许可证。除非仓库所有者后续添加许可证，否则保留所有权利。

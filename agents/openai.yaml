@@ -1,7 +1,7 @@
 interface:
-  display_name: "粉雾逆光森系摄影后期"
-  short_description: "统一粉雾肤色、克制森绿、柔和侧逆光与真实朦胧感的人像调色"
+  display_name: "日系旅行与粉雾森系摄影后期"
+  short_description: "为旅行照与森林人像选择日系、昭和、绿色森系或粉雾逆光调色"
   brand_color: "#CFAFB8"
-  default_prompt: "使用 $photo-pink-haze-forest 将这组已授权人像统一调成粉雾逆光森系，保留真实朦胧感与人物细节。"
+  default_prompt: "使用 $photo-pink-haze-forest 判断这组已授权照片适合的日系调色方向，并在保持人物、场景与构图不变的前提下统一处理。"
 policy:
   allow_implicit_invocation: true
