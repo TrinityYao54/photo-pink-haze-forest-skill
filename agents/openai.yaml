@@ -1,0 +1,7 @@
+interface:
+  display_name: "粉雾逆光森系摄影后期"
+  short_description: "统一粉雾肤色、克制森绿、柔和侧逆光与真实朦胧感的人像调色"
+  brand_color: "#CFAFB8"
+  default_prompt: "使用 $photo-pink-haze-forest 将这组已授权人像统一调成粉雾逆光森系，保留真实朦胧感与人物细节。"
+policy:
+  allow_implicit_invocation: true
