@@ -2,6 +2,12 @@
 
 English · [简体中文](README.md)
 
+![Japanese travel and pink-haze forest photo grading brand banner](assets/brand/photo-grading-hero.png)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-CFAFB8.svg)](LICENSE)
+[![Codex Skill](https://img.shields.io/badge/Codex-Skill-294A3A.svg)](SKILL.md)
+[![Privacy reviewed](https://img.shields.io/badge/public_examples-privacy_reviewed-657A69.svg)](SECURITY.md)
+
 A Codex skill for photography color grading. It reads the source image first, then selects an appropriate direction: airy Japanese travel, soft-pink travel, light Showa nostalgia, stronger Showa retro film, restrained green forest, or pink-haze backlit forest.
 
 The skill focuses on color, exposure, contrast, and lighting atmosphere. It does not intentionally change identity, architecture, composition, or scene content.
@@ -38,6 +44,8 @@ To protect privacy, the identities in these forest examples were replaced with A
 ![Restrained green forest example 1](examples/public/forest-green-before-after-01.png)
 
 ![Restrained green forest example 2](examples/public/forest-green-before-after-02.png)
+
+For the source condition, selected direction, grading decisions, and locked content behind every image, read the [four complete case studies](examples/README.en.md).
 
 ## Usage
 
@@ -79,9 +87,34 @@ Helpful details to include:
 
 ## Installation
 
+### Option 1: Download a ZIP (no Git required)
+
+1. Open the [latest release](https://github.com/TrinityYao54/photo-pink-haze-forest-skill/releases/latest).
+2. Under `Assets`, download `Source code (zip)` and extract it.
+3. Rename the extracted folder to `photo-pink-haze-forest`.
+4. Move the whole folder into the Codex Skills directory:
+   - macOS / Linux: `~/.codex/skills/`
+   - Windows: `%USERPROFILE%\.codex\skills\`
+5. If the skill does not appear immediately, quit and restart Codex.
+
+After installation, `~/.codex/skills/photo-pink-haze-forest/SKILL.md` should exist.
+
+### Option 2: Use Git
+
 ```bash
 git clone https://github.com/TrinityYao54/photo-pink-haze-forest-skill.git ~/.codex/skills/photo-pink-haze-forest
 ```
+
+To update an existing Git installation:
+
+```bash
+cd ~/.codex/skills/photo-pink-haze-forest
+git pull
+```
+
+### Uninstall
+
+Quit Codex, delete the `photo-pink-haze-forest` folder from `.codex/skills/`, and restart Codex. Removing the skill does not delete source photographs or exported edits.
 
 ## Privacy
 
@@ -91,4 +124,6 @@ The public forest examples use AI identity replacement for privacy. This does no
 
 ## License
 
-No open-source license is currently provided. All rights are reserved unless the repository owner adds a license later.
+The Skill instructions, configuration, and written documentation are available under the [MIT License](LICENSE).
+
+The example images in `examples/public/` are excluded from the MIT grant and remain all rights reserved. They may be viewed through this repository to understand the intended grading relationships. See the [public example image notice](examples/public/LICENSE.md). The MIT grant does not grant additional rights in any depicted likeness, third-party mark, architecture, or other third-party material.

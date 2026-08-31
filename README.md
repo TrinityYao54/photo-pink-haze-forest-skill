@@ -2,6 +2,12 @@
 
 [English](README_EN.md) · 简体中文
 
+![日系旅行与粉雾森系摄影后期品牌头图](assets/brand/photo-grading-hero.png)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-CFAFB8.svg)](LICENSE)
+[![Codex Skill](https://img.shields.io/badge/Codex-Skill-294A3A.svg)](SKILL.md)
+[![Privacy reviewed](https://img.shields.io/badge/public_examples-privacy_reviewed-657A69.svg)](SECURITY.md)
+
 一个面向 Codex 的摄影后期 Skill。它会先理解原图，再从多种日系方向中选择合适的调色方法：普通旅行照、柔粉旅行、日系昭和、昭和复古胶片、绿色森系或粉雾逆光森系。
 
 它专注于色彩、曝光、对比度和光影氛围，不主动改变人物、建筑、构图和画面内容。
@@ -38,6 +44,8 @@
 ![克制绿色森系示例一](examples/public/forest-green-before-after-01.png)
 
 ![克制绿色森系示例二](examples/public/forest-green-before-after-02.png)
+
+想了解每张照片为什么选择这个方向、具体调整了什么以及哪些内容保持不变，请阅读 [四个完整案例档案](examples/README.md)。
 
 ## 怎么使用
 
@@ -79,14 +87,41 @@ $photo-pink-haze-forest 看看这张照片更适合日系清透、昭和清新�
 
 ## 安装
 
+### 方法一：下载 ZIP（适合不熟悉 Git 的用户）
+
+1. 打开 [最新版本页面](https://github.com/TrinityYao54/photo-pink-haze-forest-skill/releases/latest)。
+2. 在 `Assets` 中下载 `Source code (zip)` 并解压。
+3. 将解压后的文件夹重命名为 `photo-pink-haze-forest`。
+4. 把整个文件夹放进 Codex Skills 目录：
+   - macOS / Linux：`~/.codex/skills/`
+   - Windows：`%USERPROFILE%\.codex\skills\`
+5. 如果 Skill 没有立即出现，请完全退出并重新启动 Codex。
+
+安装完成后，文件 `~/.codex/skills/photo-pink-haze-forest/SKILL.md` 应当存在。
+
+### 方法二：使用 Git
+
 ```bash
 git clone https://github.com/TrinityYao54/photo-pink-haze-forest-skill.git ~/.codex/skills/photo-pink-haze-forest
 ```
+
+如果已经安装，可以更新到最新版：
+
+```bash
+cd ~/.codex/skills/photo-pink-haze-forest
+git pull
+```
+
+### 卸载
+
+关闭 Codex，然后删除 `.codex/skills/` 下的 `photo-pink-haze-forest` 文件夹，再重新启动 Codex。卸载 Skill 不会删除你的原图或已经导出的照片。
 
 仓库主要内容：
 
 ```text
 photo-pink-haze-forest-skill/
+├── assets/
+│   └── brand/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
@@ -94,10 +129,14 @@ photo-pink-haze-forest-skill/
 │   ├── style-recipes.md
 │   └── style-recipes-en.md
 ├── examples/
+│   ├── README.md
+│   ├── README.en.md
 │   └── public/
+├── LICENSE
 ├── README.md
 ├── README_EN.md
 ├── SECURITY.md
+├── CHANGELOG.md
 └── .gitignore
 ```
 
@@ -109,4 +148,6 @@ photo-pink-haze-forest-skill/
 
 ## License
 
-当前未提供开源许可证。除非仓库所有者后续添加许可证，否则保留所有权利。
+Skill 指令、配置与文字文档采用 [MIT License](LICENSE)。
+
+`examples/public/` 中的示例图片不属于 MIT 授权范围，图片权利保留；只允许通过本仓库查看并理解 Skill 的调色目标。详细条款见 [公开示例图片说明](examples/public/LICENSE.md)。MIT 授权不代表对照片中的人物肖像、第三方标识、建筑或其他第三方内容作出额外授权。

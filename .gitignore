@@ -58,7 +58,9 @@
 !examples/public/*.png
 
 # Local photo workflows
-assets/
+assets/*
+!assets/brand/
+!assets/brand/photo-grading-hero.png
 originals/
 references/private/
 generated_images/
